@@ -1,0 +1,17 @@
+{
+    "manualPostings": [],
+    "externalSources": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/company/clarinova/jobs/",
+            "enabled": true,
+            "message": "Follow our company page on LinkedIn for the latest job openings and corporate news."
+        },
+        {
+            "platform": "Indeed",
+            "url": "https://www.indeed.com/cmp/Clarinova-Global-Solutions",
+            "enabled": true,
+            "message": "Check our Featured Employer page on Indeed for all current vacancies."
+        }
+    ]
+}
